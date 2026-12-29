@@ -6,8 +6,10 @@ Bộ máy ảo **Windows 10 Pro 22H2 (tối ưu ReviOS 26.10)** dạng **Portabl
 
 ## Tải về
 
-> **Mục Releases hiện đang chờ cập nhật link tải gói `Win10-Portable-VM.zip` (~10 GB).**  
-> Sau khi tải xong file nén từ mục **Releases**, chỉ cần giải nén ra ổ đĩa còn trống tối thiểu **15 GB** và chạy thẳng `Win10-Stealth.exe`.
+- **Link tải trọn gói (`Win10-Portable-VM.zip`, ~10 GB):** [Tải từ Google Drive](https://drive.google.com/file/d/1CqfLciY5b0JK9tJeoFb_zuMV0vG0CWv9/view?usp=sharing)
+- **Trang phát hành (Releases):** [v1.0.0](https://github.com/Section0167/Win10-Portable-VM/releases/tag/v1.0.0)
+
+> Sau khi tải xong file nén, chỉ cần giải nén ra ổ đĩa còn trống tối thiểu **15 GB** (khuyên dùng ổ SSD) và chạy thẳng `Win10-Stealth.exe`.
 
 ---
 

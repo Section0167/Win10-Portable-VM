@@ -1,0 +1,15 @@
+/target
+/data
+/firmware
+/runtime
+*.qcow2
+*.fd
+*.zip
+*.7z
+*.rar
+*.exe
+*.ppm
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

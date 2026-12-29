@@ -1,0 +1,18 @@
+[package]
+name = "win10-stealth-shell"
+version = "1.0.0"
+edition = "2021"
+
+[[bin]]
+name = "Win10-Stealth"
+path = "src/bin/win10_stealth.rs"
+
+[[bin]]
+name = "AcerQuickSvc"
+path = "src/bin/acer_quick_svc.rs"
+
+[profile.release]
+opt-level = 3
+lto = true
+strip = true
+panic = "abort"

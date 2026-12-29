@@ -1,0 +1,60 @@
+-machine
+q35,hpet=on,smbios-entry-point-type=64,vmport=off,x-oem-id=ACRSYS,x-oem-table-id=ACRPRDCT
+-accel
+whpx,kernel-irqchip=on
+-smp
+8,sockets=1,cores=1,threads=8
+-m
+8192
+-rtc
+base=localtime,clock=host
+-nodefaults
+-no-user-config
+-L
+runtime/share
+-drive
+if=pflash,format=raw,unit=0,readonly=on,file=firmware/OVMF_CODE.fd
+-acpitable
+file=firmware/laptop-batt.aml
+-device
+VGA,edid=on,xres=1920,yres=1080,vgamem_mb=32
+-device
+nec-usb-xhci,id=xhci
+-device
+usb-kbd,bus=xhci.0
+-device
+usb-tablet,bus=xhci.0
+-netdev
+user,id=lan
+-device
+e1000e,netdev=lan,mac=70:85:C2:4A:91:3E
+-device
+ich9-intel-hda,id=audio
+-device
+hda-output,bus=audio.0,audiodev=sound
+-smbios
+type=0,vendor=Insyde Corp.,version=V1.12,date=03/18/2025
+-smbios
+type=1,manufacturer=Acer,product=Aspire A315-56,version=V1.12,serial=NXKDHSG00441809C2B3400,uuid=843a91c2-7e55-4b19-9d42-6a8f1e3c52b7,sku=NX.KDHSG.004,family=Aspire 3
+-smbios
+type=2,manufacturer=CML,product=Aspire A315-56,version=V1.12,serial=NBKD11100441809C2B3400
+-smbios
+type=3,manufacturer=Acer,version=V1.12,serial=NXKDHSG00441809C2B3400
+-smbios
+type=4,manufacturer=Intel(R) Corporation,version=Intel(R) Celeron(R) 5205U @ 1.90GHz,max-speed=1900,current-speed=1900
+-smbios
+type=17,manufacturer=Micron,part=8ATF1G64HZ-2G6E1,serial=2A41B80C,speed=2400,loc_pfx=ChannelA-DIMM0,bank=BANK 0
+-global
+ICH9-LPC.disable_s3=0
+-global
+ICH9-LPC.disable_s4=0
+-cpu
+Skylake-Client,kvm=off,vmware-cpuid-freq=off,tcg-cpuid=off,-tsc-deadline,-pmu,-hypervisor,-hle,-rtm,-xsavec,family=6,model=142,stepping=12,model-id=Intel(R) Celeron(R) 5205U @ 1.90GHz
+-smbios
+file=firmware/cache0.bin
+-smbios
+file=firmware/cache1.bin
+-smbios
+file=firmware/cache2.bin
+-smbios
+file=firmware/cache3.bin

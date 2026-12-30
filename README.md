@@ -1,6 +1,6 @@
 # Win10 Portable VM — Stealth Workstation
 
-Bộ máy ảo **Windows 10 Pro 22H2 (tối ưu ReviOS 26.10)** dạng **Portable** chạy trực tiếp trên Windows 10/11 mà không cần cài đặt VMware hay VirtualBox. Giao diện điều khiển được viết bằng Rust native (`Win10-Stealth.exe`) theo phong cách VMware Workstation (1 cửa sổ duy nhất, tối màu, có thanh công cụ, snapshot, clipboard 2 chiều và kéo thả file).
+Bộ máy ảo **Windows 10 Pro 22H2 (tối ưu ReviOS 26.10)** dạng **Portable** chạy trực tiếp trên Windows 10/11 mà không cần cài đặt VMware hay VirtualBox. Giao diện điều khiển được viết bằng Rust native (`Win10-Stealth.exe`) có thanh công cụ, snapshot, clipboard 2 chiều và kéo thả file.
 
 ---
 

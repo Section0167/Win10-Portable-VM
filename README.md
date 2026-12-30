@@ -2,6 +2,7 @@
 
 Bộ máy ảo **Windows 10 Pro 22H2 (tối ưu ReviOS 26.10)** dạng **Portable** chạy trực tiếp trên Windows 10/11 mà không cần cài đặt VMware hay VirtualBox. Giao diện điều khiển được viết bằng Rust native (`Win10-Stealth.exe`) có thanh công cụ, snapshot, clipboard 2 chiều và kéo thả file.
 
+Điểm VMAware đạt được là 1/84, cái duy nhất không đạt được là virtual gpu.
 ---
 
 ## Tải về
